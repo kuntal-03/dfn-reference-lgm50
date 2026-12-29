@@ -1,0 +1,69 @@
+cff-version: 1.2.0
+message: "If you use these scripts or data, please cite this repository."
+type: software
+title: "DFN reference discharges of the LG M50 cell from 0 to 50 °C (PyBaMM, parameters of O'Regan et al. 2022)"
+version: 1.0.0
+date-released: 2026-12-29
+license: MIT
+authors:
+  - family-names: Kuntal
+    given-names: Yogesh
+    affiliation: "Indian Institute of Technology (Banaras Hindu University), Varanasi, India"
+  - family-names: Popli
+    given-names: Vardan
+    affiliation: "Indian Institute of Technology (Banaras Hindu University), Varanasi, India"
+  - family-names: Ghosh
+    given-names: Abir
+    affiliation: "Indian Institute of Technology (Banaras Hindu University), Varanasi, India"
+keywords:
+  - lithium-ion battery
+  - LG M50
+  - NMC811
+  - Doyle-Fuller-Newman model
+  - PyBaMM
+references:
+  - type: unpublished
+    title: "Multi-Cycle Modeling and Mitigation of Oxygen-Release-Driven Surface Reconstruction in NMC811 Cathodes for Tropical Operation"
+    year: 2026
+    notes: "Unpublished manuscript; the curves of this repository are its reference data"
+    authors:
+      - family-names: Kuntal
+        given-names: Yogesh
+      - family-names: Popli
+        given-names: Vardan
+      - family-names: Ghosh
+        given-names: Abir
+  - type: article
+    title: "Thermal-electrochemical parameters of a high energy lithium-ion cylindrical battery"
+    journal: "Electrochimica Acta"
+    year: 2022
+    volume: 425
+    start: "140700"
+    doi: 10.1016/j.electacta.2022.140700
+    authors:
+      - family-names: "O'Regan"
+        given-names: Kieran
+      - family-names: "Brosa Planella"
+        given-names: Ferran
+      - family-names: Widanage
+        given-names: "W. Dhammika"
+      - family-names: Kendrick
+        given-names: Emma
+  - type: article
+    title: "Python Battery Mathematical Modelling (PyBaMM)"
+    journal: "Journal of Open Research Software"
+    year: 2021
+    volume: 9
+    start: "14"
+    doi: 10.5334/jors.309
+    authors:
+      - family-names: Sulzer
+        given-names: Valentin
+      - family-names: Marquis
+        given-names: "Scott G."
+      - family-names: Timms
+        given-names: Robert
+      - family-names: Robinson
+        given-names: Martin
+      - family-names: Chapman
+        given-names: "S. Jon"

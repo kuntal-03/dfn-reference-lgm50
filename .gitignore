@@ -1,0 +1,7 @@
+# created by run_dfn_discharges.py; the curves used in the paper are in data/dfn_reference
+results/
+
+# Python
+__pycache__/
+.venv/
+venv/
